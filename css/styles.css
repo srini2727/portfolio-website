@@ -839,3 +839,12 @@ p {
     opacity: 1;
     transform: translateY(0);
 }
+/* Resume downloads remain accessible in the hero and dedicated section. */
+.hero-resume { margin: 18px 0 0; }
+.resume-section p { max-width: 700px; }
+.resume-section .cta-button { margin-top: 15px; }
+.hero-section { padding-top: 120px; padding-bottom: 60px; }
+@media (max-width: 480px) {
+    .skills-list { grid-template-columns: 1fr; }
+    .projects-grid { grid-template-columns: minmax(0, 1fr); }
+}

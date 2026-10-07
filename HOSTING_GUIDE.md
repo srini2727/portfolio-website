@@ -10,12 +10,12 @@ This site is hosted on **GitHub Pages** and served at **https://srinik.me**.
 
 ## Updating the site
 
-1. Edit `index.html`, `css/styles.css`, `js/script.js`, or anything in `assets/`.
+1. Edit `index.html`, `css/styles.css`, `js/script.js`, or `resume.pdf`.
 2. Commit to `main` (directly, or via a pull request you merge).
 3. Watch the run under the repo's **Actions** tab.
 4. When it goes green, hard-refresh the site: `Ctrl + Shift + R` (Windows) or `Cmd + Shift + R` (Mac).
 
-To swap the resume PDF, upload the new file over `assets/resume.pdf` — the Resume button in the navbar points there.
+To swap the resume PDF, replace `resume.pdf` at the repository root. The download links in the navbar, hero, and Resume section all point to this file and use the filename `Srinivasa_Kommireddy_Resume.pdf`.
 
 ## DNS configuration
 
