@@ -1,303 +1,212 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Srinivasa Reddy Kommireddy | Generative AI Engineer &amp; Data Engineer</title>
-    <meta name="description"
-        content="Portfolio of Srinivasa Reddy Kommireddy, a Generative AI Engineer and Data Engineer with 4+ years building production AI systems and real-time data pipelines for healthcare and insurance.">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Srinivasa Reddy Kommireddy | AI-Powered Marketing for Local Businesses</title>
+    <meta name="description" content="I help local businesses grow with AI-powered marketing: short video, explainers, websites, local SEO and AI-search, ads and plain-language reporting, with a human checking every step.">
+    <meta name="color-scheme" content="light dark">
+    <meta name="theme-color" content="#f7f5f0" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#14161a" media="(prefers-color-scheme: dark)">
+    <link rel="canonical" href="https://srinik.me/">
 
-    <!-- Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@300;400;500;600&family=Inter:wght@300;400;500;600;700&display=swap"
-        rel="stylesheet">
+    <!-- Open Graph / social preview -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://srinik.me/">
+    <meta property="og:title" content="Srinivasa Reddy Kommireddy | AI-Powered Marketing for Local Businesses">
+    <meta property="og:description" content="Content, video, search and websites for local businesses, drafted with AI and approved by a human before anything goes live.">
+    <meta name="twitter:card" content="summary">
 
-    <!-- Icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-
-    <!-- Styles -->
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231f6f5c'/%3E%3Ctext x='32' y='42' font-family='Arial,sans-serif' font-size='28' font-weight='700' fill='white' text-anchor='middle'%3ESK%3C/text%3E%3C/svg%3E">
     <link rel="stylesheet" href="css/styles.css">
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Srinivasa Reddy Kommireddy",
+        "url": "https://srinik.me/",
+        "jobTitle": "AI-powered marketing for local businesses",
+        "email": "mailto:srinikreddy1998@gmail.com",
+        "sameAs": [
+            "https://www.linkedin.com/in/srinikreddy",
+            "https://github.com/srini2727"
+        ],
+        "knowsAbout": ["Short-form video", "Explainer videos", "Websites for local businesses", "Local SEO", "AI-search optimisation", "Google Ads", "Meta Ads", "Marketing reporting", "Data engineering", "Analytics"]
+    }
+    </script>
+
+    <!-- Apply saved theme before paint to avoid a flash -->
+    <script>
+        (function () {
+            try {
+                var t = localStorage.getItem('theme');
+                if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t;
+            } catch (e) {}
+        })();
+    </script>
 </head>
 
 <body>
-    <!-- Navbar -->
-    <nav class="navbar">
-        <div class="nav-container">
-            <a href="#" class="logo">SK</a>
-            <div class="nav-links">
-                <ol>
-                    <li><a href="#about">About</a></li>
-                    <li><a href="#experience">Experience</a></li>
-                    <li><a href="#education">Education</a></li>
-                    <li><a href="#projects">Work</a></li>
-                    <li><a href="#contact">Contact</a></li>
-                </ol>
-                <a href="resume.pdf" class="resume-button" download="Srinivasa_Kommireddy_Resume.pdf">Download Resume</a>
-            </div>
-            <div class="menu-toggle">
-                <i class="fas fa-bars"></i>
-            </div>
-        </div>
-    </nav>
+    <a class="skip-link" href="#main">Skip to content</a>
 
-    <!-- Social Sidebars -->
-    <div class="side-element left">
-        <ul class="social-list">
-            <li><a href="https://github.com/srini2727" target="_blank"><i class="fab fa-github"></i></a></li>
-            <li><a href="https://www.linkedin.com/in/srinikreddy" target="_blank" aria-label="LinkedIn"><i
-                        class="fab fa-linkedin-in"></i></a></li>
-            <li><a href="mailto:srinikreddy1998@gmail.com" aria-label="Email"><i class="far fa-envelope"></i></a></li>
-        </ul>
-    </div>
+    <header class="site-header">
+        <nav class="nav wrap" aria-label="Main">
+            <a href="#top" class="logo" aria-label="Srinivasa Reddy Kommireddy, home">SK</a>
+            <ul class="nav-links">
+                <li><a href="#services">Services</a></li>
+                <li><a href="#how">How I work</a></li>
+                <li><a href="#data">Data &amp; analytics</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button type="button" class="theme-toggle" aria-label="Switch colour theme" title="Switch colour theme">
+                <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4.5"/><path d="M12 1.5v3M12 19.5v3M1.5 12h3M19.5 12h3M4.6 4.6l2.1 2.1M17.3 17.3l2.1 2.1M4.6 19.4l2.1-2.1M17.3 6.7l2.1-2.1"/></svg>
+                <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11z"/></svg>
+            </button>
+        </nav>
+    </header>
 
-    <div class="side-element right">
-        <a href="mailto:srinikreddy1998@gmail.com" class="email-link">srinikreddy1998@gmail.com</a>
-    </div>
+    <main id="main">
 
-    <!-- Main Content -->
-    <main id="content">
-
-        <!-- Hero Section -->
-        <section id="hero" class="hero-section">
-            <h1 class="fade-in-up" style="animation-delay: 0.1s">Hi, my name is</h1>
-            <h2 class="big-heading fade-in-up" style="animation-delay: 0.2s">Srinivasa Reddy Kommireddy.</h2>
-            <h3 class="big-heading fade-in-up" style="animation-delay: 0.3s">I build AI systems and
-                data pipelines.</h3>
-            <p class="fade-in-up" style="animation-delay: 0.4s">
-                Generative AI Engineer &amp; Data Engineer with 4+ years building production Generative AI
-                systems and real-time pipelines for healthcare and insurance &mdash; using Python, SQL,
-                Snowflake, Databricks, and Azure OpenAI.
-            </p>
-            <a href="#projects" class="cta-button fade-in-up" style="animation-delay: 0.5s">View My Work</a>
-            <a href="resume.pdf" class="resume-button hero-resume" download="Srinivasa_Kommireddy_Resume.pdf">Download Resume (PDF)</a>
-        </section>
-
-        <!-- About Section -->
-        <section id="about" class="section">
-            <h2 class="section-heading">About Me</h2>
-            <div class="about-content">
-                <div class="about-text">
-                    <p>
-                        I'm a Generative AI Engineer and Data Engineer with 4+ years of experience building
-                        real-time data pipelines and production AI systems across healthcare and financial claims
-                        platforms. At UnitedHealth Group, I build denial-explanation assistants and retrieval-augmented
-                        generation (RAG) systems that help analysts understand claims and coding policies.
-                    </p>
-                    <p>
-                        My work spans 50M+ claims and $150M+ in healthcare spend, with $4.2M in reimbursement
-                        recovery opportunities identified and a 15% reduction in avoidable denials. I build governed
-                        pipelines, feature datasets, and analytics that support Finance, Operations, and data science teams.
-                    </p>
-                    <p>
-                        Microsoft Certified: Fabric Analytics Engineer Associate and Power BI Data Analyst Associate.
-                    </p>
-                    <p>Technologies and practices I work with:</p>
-                    <ul class="skills-list">
-                        <li>OpenAI API &amp; Azure OpenAI</li>
-                        <li>RAG &amp; Semantic Search</li>
-                        <li>Prompt Engineering &amp; LLM Evaluation</li>
-                        <li>Python, Pandas &amp; Scikit-learn</li>
-                        <li>SQL &amp; Data Modeling</li>
-                        <li>Databricks &amp; PySpark</li>
-                        <li>Spark Structured Streaming</li>
-                        <li>Snowflake &amp; ETL/ELT</li>
-                        <li>Airflow &amp; CDC Pipelines</li>
-                        <li>Azure &amp; AWS</li>
-                        <li>Power BI, DAX &amp; RLS</li>
-                        <li>Data Quality &amp; Feature Engineering</li>
-                    </ul>
-                </div>
+        <!-- 1. Hero -->
+        <section id="top" class="hero wrap" aria-labelledby="hero-name">
+            <p class="eyebrow">AI-powered marketing</p>
+            <h1 id="hero-name">Srinivasa Reddy Kommireddy</h1>
+            <p class="hero-line">I help local businesses grow with AI-powered marketing &mdash; content, video, search and websites &mdash; with a human checking every step.</p>
+            <div class="hero-actions">
+                <a href="#contact" class="btn btn-primary">Get in touch</a>
+                <a href="resume.pdf" class="btn btn-ghost" download="Srinivasa_Kommireddy_Resume.pdf">Download resume (PDF)</a>
             </div>
         </section>
 
-        <!-- Experience Section -->
-        <section id="experience" class="section">
-            <h2 class="section-heading">Where I've Worked</h2>
-            <div class="jobs-tabs">
-                <div class="tab-list" role="tablist">
-                    <button class="tab-button active" data-id="job-1">UnitedHealth Group</button>
-                    <button class="tab-button" data-id="job-2">Swiss Re</button>
-                </div>
-                <div class="job-panels">
-                    <div id="job-1" class="job-panel active">
-                        <h3>Generative AI Engineer &amp; Data Engineer <span class="company">@ UnitedHealth Group</span></h3>
-                        <p class="range">Feb 2025 &ndash; Present</p>
-                        <ul>
-                            <li>Engineered an OpenAI API and Python denial-explanation pipeline that generates plain-language explanations of claim-denial propensity model outputs in near real time, reducing manual case-review time.</li>
-                            <li>Built a RAG-based coding and policy knowledge engine with Azure OpenAI, vector embeddings, and semantic search over CMS guidelines and payer policies, enabling natural-language retrieval of ICD-10/CPT rules.</li>
-                            <li>Built real-time and batch pipelines in Azure Databricks (PySpark) processing 50M+ claims and $150M+ in healthcare spend, powering Medical Loss Ratio and AR-aging reporting.</li>
-                            <li>Designed SQL-driven ETL/ELT pipelines to investigate coding and authorization gaps, reducing avoidable denials by 15% and driving an estimated $4.2M increase in annual reimbursement recovery.</li>
-                            <li>Built feature-engineering pipelines with Python, pandas, scikit-learn, and PySpark for claim-denial propensity modeling, and evaluated AI-generated explanations against clinical and coding accuracy standards.</li>
-                            <li>Standardized EDI 837/835 and FHIR datasets through HIPAA-compliant pipelines with automated checks achieving 99.9% data integrity. Statistical validation confirmed a $2M reduction in manual rework costs.</li>
-                            <li>Engineered Snowflake models and pipelines for Power BI dashboards and partnered with Finance and Operations to improve authorization workflows, reducing processing delays by 22%.</li>
-                        </ul>
-                    </div>
-                    <div id="job-2" class="job-panel">
-                        <h3>Data Engineer <span class="company">@ Swiss Re</span></h3>
-                        <p class="range">Jun 2020 &ndash; Jul 2023</p>
-                        <ul>
-                            <li>Architected a real-time claims analytics model in Databricks using SQL and PySpark to centralize policy terms, trigger attributes, and claims data for pre-approval validation and operational reporting.</li>
-                            <li>Explored early OpenAI API and prompt-engineering applications to prototype natural-language summaries of claims-triage rationale and policy exceptions.</li>
-                            <li>Engineered rule-based pipelines and exception reporting with SQL, PySpark, and DAX, enabling 25&ndash;35% safe auto-approval and reducing median claims triage time by 87%, from 24 hours to 3 hours.</li>
-                            <li>Automated data-quality and reconciliation checks for schema consistency, nulls, ranges, and cross-field business rules, reducing manual validation effort by 50% and reconciliation exceptions by 40%.</li>
-                            <li>Built the semantic data layer and row-level-security model behind Power BI dashboards monitoring claims SLAs, auto-approval performance, and exception drivers.</li>
-                            <li>Partnered with Actuaries and Claims Leads to translate policy language and risk thresholds into governed SQL and PySpark business rules, maintaining controlled updates and consistent reporting.</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </section>
+        <!-- 2. What I do -->
+        <section id="services" class="section wrap" aria-labelledby="services-title">
+            <h2 id="services-title" class="section-title">What I do</h2>
+            <p class="section-intro">Six services, one approach: AI does the heavy lifting, and nothing reaches your customers until a person has checked it.</p>
 
-        <!-- Education Section -->
-        <section id="education" class="section">
-            <h2 class="section-heading">Education</h2>
-            <div class="education-content">
-                <div class="education-item">
-                    <h3>St. Francis College</h3>
-                    <p class="degree">Master of Science in Information Technology</p>
-                    <p class="range">Aug 2023 &ndash; Dec 2024</p>
-                </div>
-                <div class="education-item">
-                    <h3>Certifications</h3>
-                    <p class="degree">Microsoft Certified: Fabric Analytics Engineer Associate</p>
-                    <p class="degree">Microsoft Certified: Power BI Data Analyst Associate</p>
-                </div>
-            </div>
-        </section>
+            <ul class="services-grid">
+                <li class="card">
+                    <h3>Social media &amp; short video</h3>
+                    <p>Reels cut from your real footage, with hooks, captions, music and branded end cards.</p>
+                </li>
 
-        <!-- Projects Section -->
-        <section id="projects" class="section">
-            <h2 class="section-heading">Some Things I've Built</h2>
-            <ul class="projects-grid">
-                <!-- Project 1 -->
+                <li class="card">
+                    <h3>Explainer videos</h3>
+                    <p>Story-driven explainers built from graphics and sourced facts, so a business can tell its story clearly.</p>
+                </li>
 
-                <!-- Project 4 -->
-                <li class="project-card">
-                    <div class="project-content">
-                        <header>
-                            <div class="project-top">
-                                <div class="folder-icon"><i class="far fa-folder"></i></div>
-                                <div class="project-links">
-                                    <a href="https://github.com/srini2727/RetailPulse-Fabric-EndToEnd" target="_blank"
-                                        aria-label="GitHub Link"><i class="fab fa-github"></i></a>
-                                </div>
-                            </div>
-                            <h3 class="project-title"><a href="https://github.com/srini2727/RetailPulse-Fabric-EndToEnd"
-                                    target="_blank">RetailPulse - Fabric Analytics</a></h3>
-                            <div class="project-description">
-                                <p>Enterprise-grade Microsoft Fabric analytics platform demonstrating a full Lakehouse
-                                    architecture. Features raw-to-silver-to-gold processing, Warehouse Star Schema, and
-                                    real-time Power BI reporting.</p>
-                            </div>
-                        </header>
-                        <footer>
-                            <ul class="project-tech-list">
-                                <li>Microsoft Fabric</li>
-                                <li>SQL</li>
-                                <li>Python</li>
-                                <li>Power BI</li>
-                            </ul>
-                        </footer>
+                <li class="card">
+                    <h3>Websites</h3>
+                    <p>Fast, mobile-first websites for local shops, with hours, offers and location details easy to find.</p>
+                </li>
+
+                <li class="card">
+                    <h3>Local SEO &amp; AI search</h3>
+                    <p>Structured data, store pages and FAQs written so Google and AI assistants can find and quote them accurately.</p>
+                    <div class="proof">
+                        <p class="proof-label">Example</p>
+                        <p class="proof-text">Built local SEO and AI-search optimisation (structured data, store pages, FAQs).</p>
                     </div>
                 </li>
-                <!-- Project 5 -->
-                <li class="project-card">
-                    <div class="project-content">
-                        <header>
-                            <div class="project-top">
-                                <div class="folder-icon"><i class="far fa-folder"></i></div>
-                                <div class="project-links">
-                                    <a href="https://github.com/srini2727/Hospital_Project_End_to_End" target="_blank"
-                                        aria-label="GitHub Link"><i class="fab fa-github"></i></a>
-                                </div>
-                            </div>
-                            <h3 class="project-title"><a href="https://github.com/srini2727/Hospital_Project_End_to_End"
-                                    target="_blank">Hospital Analytics Platform</a></h3>
-                            <div class="project-description">
-                                <p>End-to-end data engineering solution ingesting data from 3 separate hospital systems
-                                    into Snowflake. Orchestrated via Mage.ai with dbt transformations and data quality
-                                    checks.</p>
-                            </div>
-                        </header>
-                        <footer>
-                            <ul class="project-tech-list">
-                                <li>Snowflake</li>
-                                <li>dbt</li>
-                                <li>Mage.ai</li>
-                                <li>SQL</li>
-                            </ul>
-                        </footer>
+
+                <li class="card">
+                    <h3>Ads</h3>
+                    <p>Google and Meta campaign planning with spending caps set up front. Nothing launches without your approval.</p>
+                    <div class="proof">
+                        <p class="proof-label">Method</p>
+                        <p class="proof-text">Plan, agree a cap, get sign-off, launch, then review together.</p>
                     </div>
                 </li>
-                <!-- Project 6 -->
-                <li class="project-card">
-                    <div class="project-content">
-                        <header>
-                            <div class="project-top">
-                                <div class="folder-icon"><i class="far fa-folder"></i></div>
-                                <div class="project-links">
-                                    <a href="https://github.com/srini2727/flipkart_sentiment_analysis" target="_blank"
-                                        aria-label="GitHub Link"><i class="fab fa-github"></i></a>
-                                </div>
-                            </div>
-                            <h3 class="project-title"><a href="https://github.com/srini2727/flipkart_sentiment_analysis"
-                                    target="_blank">Flipkart Sentiment Analysis</a></h3>
-                            <div class="project-description">
-                                <p>NLP machine learning pipeline classifying product reviews as positive or negative.
-                                    Features a dual-analysis approach (VADER + Logistic Regression) interacting via a
-                                    Streamlit web app.</p>
-                            </div>
-                        </header>
-                        <footer>
-                            <ul class="project-tech-list">
-                                <li>Python</li>
-                                <li>NLP</li>
-                                <li>Scikit-Learn</li>
-                                <li>Streamlit</li>
-                            </ul>
-                        </footer>
+
+                <li class="card">
+                    <h3>Reporting</h3>
+                    <p>A monthly summary of what happened and what to do next, explained in plain language.</p>
+                    <div class="proof">
+                        <p class="proof-label">Method</p>
+                        <p class="proof-text">What worked, what didn&rsquo;t, and the next steps, without the jargon.</p>
                     </div>
                 </li>
             </ul>
         </section>
 
-        <!-- Resume Section -->
-        <section id="resume" class="section resume-section">
-            <h2 class="section-heading">Resume</h2>
-            <p>Explore my experience in Generative AI, data engineering, and claims analytics,
-                including my technical skills, education, and Microsoft certifications.</p>
-            <a href="resume.pdf" class="cta-button" download="Srinivasa_Kommireddy_Resume.pdf">Download Resume (PDF)</a>
+        <!-- 3. How I work -->
+        <section id="how" class="section wrap" aria-labelledby="how-title">
+            <h2 id="how-title" class="section-title">How I work</h2>
+            <ol class="principles">
+                <li>
+                    <h3>AI drafts, a human approves</h3>
+                    <p>Every post, page and ad is checked and approved by a person before it goes live.</p>
+                </li>
+                <li>
+                    <h3>No invented facts</h3>
+                    <p>Every price, opening hour and offer is confirmed with the business first.</p>
+                </li>
+                <li>
+                    <h3>Real photos and video only</h3>
+                    <p>I edit your real photos and footage. I don&rsquo;t generate fake ones with AI.</p>
+                </li>
+                <li>
+                    <h3>Your brand voice</h3>
+                    <p>I learn how you sound from your own posts, so the content reads like you wrote it.</p>
+                </li>
+                <li>
+                    <h3>Privacy and consent first</h3>
+                    <p>Each client&rsquo;s data is kept separate, and customers appear only with their consent.</p>
+                </li>
+            </ol>
         </section>
 
-        <!-- Contact Section -->
-        <section id="contact" class="section contact-section">
-            <h2 class="section-heading text-center">What's Next?</h2>
-            <h2 class="title">Get In Touch</h2>
-            <p class="contact-text">
-                I'm open to Generative AI and data engineering opportunities. Get in touch to discuss
-                production AI systems, real-time data pipelines, or claims analytics.
-            </p>
-            <a href="mailto:srinikreddy1998@gmail.com" class="cta-button">Say Hello</a>
+        <!-- 4. Data & analytics -->
+        <section id="data" class="section wrap" aria-labelledby="data-title">
+            <h2 id="data-title" class="section-title">Data &amp; analytics</h2>
+            <p class="section-intro">The foundation for everything above. My background is generative AI and data engineering for healthcare and insurance: building data pipelines, retrieval-based AI assistants and the dashboards teams use to make decisions. Microsoft Certified: Fabric Analytics Engineer Associate and Power BI Data Analyst Associate. MS in Information Technology, St. Francis College.</p>
+
+            <ul class="projects-grid">
+                <li class="card project">
+                    <h3><a href="https://github.com/srini2727/RetailPulse-Fabric-EndToEnd" rel="noopener">RetailPulse &mdash; Fabric analytics</a></h3>
+                    <p>A Microsoft Fabric analytics platform with a full Lakehouse architecture: raw-to-silver-to-gold processing, a warehouse star schema and Power BI reporting.</p>
+                    <ul class="tags" aria-label="Tools used">
+                        <li>Microsoft Fabric</li><li>SQL</li><li>Python</li><li>Power BI</li>
+                    </ul>
+                </li>
+                <li class="card project">
+                    <h3><a href="https://github.com/srini2727/Hospital_Project_End_to_End" rel="noopener">Hospital analytics platform</a></h3>
+                    <p>An end-to-end data pipeline that brings data from several hospital systems into Snowflake, orchestrated with Mage.ai and transformed with dbt, with data-quality checks built in.</p>
+                    <ul class="tags" aria-label="Tools used">
+                        <li>Snowflake</li><li>dbt</li><li>Mage.ai</li><li>SQL</li>
+                    </ul>
+                </li>
+                <li class="card project">
+                    <h3><a href="https://github.com/srini2727/flipkart_sentiment_analysis" rel="noopener">Flipkart sentiment analysis</a></h3>
+                    <p>A natural-language pipeline that classifies product reviews as positive or negative, comparing VADER with logistic regression in a Streamlit app.</p>
+                    <ul class="tags" aria-label="Tools used">
+                        <li>Python</li><li>NLP</li><li>scikit-learn</li><li>Streamlit</li>
+                    </ul>
+                </li>
+            </ul>
+            <p class="more"><a href="resume.pdf" download="Srinivasa_Kommireddy_Resume.pdf">Full background in my resume (PDF)</a></p>
+        </section>
+
+        <!-- 5. Contact -->
+        <section id="contact" class="section wrap contact" aria-labelledby="contact-title">
+            <h2 id="contact-title" class="section-title">Let&rsquo;s talk</h2>
+            <p>Run a local business and want help with content, video, search or your website? Send me a note about what you&rsquo;d like to improve.</p>
+            <div class="hero-actions">
+                <a href="mailto:srinikreddy1998@gmail.com" class="btn btn-primary">srinikreddy1998@gmail.com</a>
+            </div>
+            <ul class="social">
+                <li><a href="https://www.linkedin.com/in/srinikreddy" rel="noopener">LinkedIn</a></li>
+                <li><a href="https://github.com/srini2727" rel="noopener">GitHub</a></li>
+                <li><a href="resume.pdf" download="Srinivasa_Kommireddy_Resume.pdf">Resume (PDF)</a></li>
+            </ul>
         </section>
 
     </main>
 
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="social-mobile">
-            <ul>
-                <li><a href="https://github.com/srini2727" target="_blank"><i class="fab fa-github"></i></a></li>
-                <li><a href="https://www.linkedin.com/in/srinikreddy" target="_blank"><i class="fab fa-linkedin-in"></i></a></li>
-                <li><a href="mailto:srinikreddy1998@gmail.com"><i class="far fa-envelope"></i></a></li>
-            </ul>
-        </div>
-        <p>Built with HTML, CSS & JS by Srinivasa Kommireddy</p>
+    <footer class="site-footer wrap">
+        <p>Srinivasa Reddy Kommireddy</p>
     </footer>
 
-    <script src="js/script.js"></script>
+    <script src="js/script.js" defer></script>
 </body>
-
 </html>
